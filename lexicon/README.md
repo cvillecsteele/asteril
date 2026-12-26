@@ -9,3 +9,7 @@ Each entry gives its form, function, reading in this dialect, version, status an
 - **coinage** marks a new form in this project.
 
 The inflected pronouns are regular combinations. For example *mive* uses *mi* and *-ve*. The [memory rules](../grammar/memory.md) treat *miri* and *ilo* as whole pronouns. No person, date or donor can be reconstructed from the spelling of either pronoun.
+
+For 0.3 the [posting convention](../grammar/succession.md) gives *na* another function and tries *pra* with a role. The version field identifies the entry’s addition to this inventory. A word can appear earlier in a story or dialogue.
+
+The [reader’s wordbook](../reader/words.json) is a separate teaching aid. It has a single entry per spelling, including the regular derivatives *mive* and *miva* and the three story names. Its status labels describe the use a reader encounters. The [count matrix](../corpus/README.md) has a narrower scope.

@@ -1,0 +1,106 @@
+[
+  {
+    "title": "A name left blank",
+    "scene": "Ari has never met the next keeper. The first word of the letter is enough to address them.",
+    "line": "Miva,",
+    "ask": "What does Ari know about the reader they want?",
+    "choices": [
+      ["They are the keeper just before Ari.", "The word for the previous holder ends in -ve."],
+      ["They will take the next watch.", "The ending -va looks forward one place in the succession. Ari can leave the name blank."],
+      ["They will be a different person.", "One person can stand consecutive watches. Miva leaves identity open."]
+    ],
+    "key": 1,
+    "focus": "miva"
+  },
+  {
+    "title": "Two names in ink",
+    "scene": "Bo can see the ledger and a second name. Neither name is legible to us.",
+    "line": "Zoi kio.",
+    "ask": "What can we safely count?",
+    "choices": [
+      ["Two names.", "Zoi counts names. One person could use two of them."],
+      ["Two people who wrote.", "One hand could have written both names."],
+      ["Two separate memories.", "Kio is a name here. The line says nothing about remembering."]
+    ],
+    "key": 0,
+    "focus": "kio"
+  },
+  {
+    "title": "A visitor at the window",
+    "scene": "The keeper before Bo was Cy. Ari visited for ten minutes and gave Bo a memory. Bo writes this line.",
+    "line": "Rikoda na Ari ke ilo ha skri ji.",
+    "ask": "Whom does the sentence identify by name?",
+    "choices": [
+      ["The previous keeper.", "That role belongs to Cy in this scene. The name follows rikoda na."],
+      ["The person who wrote the line inside the memory.", "Ilo gives us a viewpoint. It supplies no name for the person inside."],
+      ["The person who passed on the memory.", "Ari follows na. The giver of a memory may have received it from someone else."]
+    ],
+    "key": 2,
+    "focus": "ilo"
+  },
+  {
+    "title": "Rain against glass",
+    "scene": "Read Cy’s two weather reports in order.",
+    "line": "Rikoda na Ari ke ilo kika hu ula.\nDobari mi kika hu ula.",
+    "ask": "Who hears the second fall of rain?",
+    "choices": [
+      ["Ari, in the same memory.", "Ari supplied the memory. Its scope ends at the first full stop."],
+      ["Cy, in the present.", "Dobari means now. Mi is Cy, the writer. The second sentence has its own starting point."],
+      ["Bo, the person reading.", "Bo is the addressee, tu. We do not yet know whether Bo can hear it."]
+    ],
+    "key": 1,
+    "focus": "dobari"
+  },
+  {
+    "title": "What the log says",
+    "scene": "You have only a written record. It says the house is open. You doubt the entry.",
+    "line": "… ke hu bacu e paxa.",
+    "ask": "Which opening keeps both facts?",
+    "choices": [
+      ["Leka duba", "Leka gives the record as the source. Duba marks your doubt about what it says."],
+      ["Miru duba", "Miru would make you an eyewitness. You have only the log."],
+      ["Leka kredi", "This would accept the entry. Your source is right, but your judgment has changed."]
+    ],
+    "key": 0,
+    "focus": "duba"
+  },
+  {
+    "title": "An old hand",
+    "scene": "The writer recognizes a signature from before a long gap in their memory.",
+    "line": "Leka sabi ke miri ha skri ji.",
+    "ask": "What does miri add?",
+    "choices": [
+      ["The signature is genuine.", "A knowledge claim is open to challenge. A pronoun cannot authenticate ink."],
+      ["The writer remembers the moment.", "The source is reading. A memory would take rikoda."],
+      ["The writer claims the earlier signer as themselves.", "Miri asserts continuity even where direct recollection fails."]
+    ],
+    "key": 2,
+    "focus": "miri"
+  },
+  {
+    "title": "A third pair of hands",
+    "scene": "Ari transfers a memory to Bo. Bo passes it to you. You want to preserve the immediate source.",
+    "line": "… ke ilo kika hu ula.",
+    "ask": "Which introduction fits?",
+    "choices": [
+      ["Rikoda na Ari", "Ari gave the memory to Bo. Using Ari here would skip a link."],
+      ["Rikoda na Bo", "Bo passed it to you. To preserve Ari’s part too, quote Bo’s own account separately."],
+      ["Leka", "That would fit a written record. It also leaves ilo without a memory to inhabit."]
+    ],
+    "key": 1,
+    "focus": "rikoda"
+  },
+  {
+    "title": "The last word",
+    "scene": "Cy has written Bo’s name. Bo has written Cy’s. At the foot of the page there is room for one word.",
+    "line": "Tumi.",
+    "ask": "Who must be inside this “we”?",
+    "choices": [
+      ["Cy and Bo, with room for others.", "Tumi includes the addressee. The word alone sets no upper limit on the group."],
+      ["Exactly two people, always.", "The letters bring two people into focus. Inclusive we can also address a room."],
+      ["Cy’s crew, with Bo left out.", "That reading would take mihu, the other kind of we."]
+    ],
+    "key": 0,
+    "focus": "tumi"
+  }
+]

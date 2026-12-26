@@ -4,7 +4,7 @@
 
 Asteril is an independent proposal for a dialect of [Gaberil](https://gaberil.lorepunk.ai/). The examples below illustrate the proposal. Links to numbered texts point to community writing that inspired it.
 
-The [0.2 supplement](grammar/memory.md) adds ways to describe received memories and earlier selves. See also the [pronunciation guide](grammar/pronunciation.md).
+The [0.2 supplement](grammar/memory.md) adds ways to describe received memories and earlier selves. The [0.3 supplement](grammar/succession.md) tries assigning one duty to a pair. See also the [pronunciation guide](grammar/pronunciation.md).
 
 ## 1. Who keeps the fire?
 
@@ -114,7 +114,7 @@ The scene contains two observations at different times. Both keepers can be righ
 
 **A fork in succession**
 
-A keeper hands the work to two people. Singular *miva* cannot identify both. Name each successor or address them separately. It is an open question whether a plural successor should denote a team or several parallel continuations.
+A keeper hands the work to two people. Singular *miva* cannot identify both. Name each successor or address them separately. The [paired succession proposal](grammar/succession.md) now tries *pra miva* for a team of two. Several parallel continuations remain an open question.
 
 **Multiple sources**
 

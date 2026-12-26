@@ -1,5 +1,12 @@
 # Asteril changes
 
+## 0.3 · Two Windows & One Key
+
+- Added [One Key](literature/one-key.md). The [succession proposal](grammar/succession.md) tries *na* for a duty and *pra* for a pair who take one place together. The [reading exercise](experiments/one-key/README.md) compares three ways of naming two successors. No independent responses are reported.
+- Added an [offline reader](reader/README.md) with four illustrations, word notes, optional stress and English, a sentence desk, alternate duty slips and practice questions.
+- Typeset [a 20-page book](output/pdf/README.md) and a five-sheet folded edition.
+- Published [spelling counts](corpus/README.md) for the reader and a [study of endings](essays/the-last-word.md) in the December 2026 Gaberil sample. The counts exclude all Asteril examples.
+
 ## 0.2 · Person, memory and continuity
 
 - Added the essay and the letters *Two Windows*.

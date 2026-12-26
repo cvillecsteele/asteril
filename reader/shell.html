@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<meta name="theme-color" content="#f9f6ed">
+<title>Two Windows · Asteril</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23b75021' d='m16 0 3 13 13 3-13 3-3 13-3-13L0 16l13-3Z'/%3E%3C/svg%3E">
+<style>
+<!--STYLE-->
+</style>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="mast">
+  <div class="mast-inner">
+    <a class="brand" href="#ari" aria-label="Asteril, first letter">
+      <svg width="40" height="40" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+        <circle cx="20" cy="20" r="15.7" stroke="currentColor" stroke-width="1.2"/>
+        <path d="m20 0 3.3 16.7L40 20l-16.7 3.3L20 40l-3.3-16.7L0 20l16.7-3.3Z" fill="currentColor"/>
+        <path d="m7 7 13 10 13-10-10 13 10 13-13-10L7 33l10-13Z" fill="currentColor"/>
+        <circle cx="20" cy="20" r="2.5" fill="#f9f6ed"/>
+      </svg>Asteril
+    </a>
+    <nav aria-label="Reader sections">
+      <a id="letters-link" href="#ari">Two Windows</a>
+      <a id="key-link" href="#key">One Key</a>
+      <a href="#desk"><span>Sentence&nbsp;</span>Desk</a>
+      <a href="#words" aria-label="Wordbook">Word<span>book</span><i>s</i></a>
+      <a href="#practice">Practice</a>
+    </nav>
+    <button class="guide-btn" data-action="guide">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg>Reader’s guide
+    </button>
+  </div>
+</header>
+<div id="announce" class="sr" role="status"></div>
+<main id="content" tabindex="-1">
+<noscript>This offline edition needs JavaScript. A plain text edition of Two Windows is in the literature folder of the Asteril repository.</noscript>
+</main>
+<footer>
+  <span>Asteril <span aria-hidden="true">✦</span> 0.3</span>
+  <span>An experimental dialect of Gaberil</span>
+  <button data-action="about">About this edition</button>
+</footer>
+<dialog id="popup" aria-labelledby="pop-title">
+  <div class="popwrap">
+    <button class="icon close" aria-label="Close" data-action="close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg></button>
+    <div id="pop-body"></div>
+  </div>
+</dialog>
+<script type="application/json" id="data"><!--DATA--></script>
+<script>
+<!--ENGINE-->
+<!--SCRIPT-->
+</script>
+</body>
+</html>

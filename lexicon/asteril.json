@@ -313,5 +313,62 @@
     "sources": [
       "https://gaberil.lorepunk.ai/word/sabi"
     ]
+  },
+  {
+    "form": "pra",
+    "role": "pair",
+    "reading": "two people jointly occupying one place in a succession",
+    "basis": "Applies the proposed dual modifier outside an inflected role expression. No standalone occurrence in the 54 texts.",
+    "status": "convention",
+    "version": "0.3",
+    "sources": [
+      "https://gaberil.lorepunk.ai/word/pra"
+    ]
+  },
+  {
+    "form": "na",
+    "role": "duty",
+    "reading": "links a holder to a duty understood in context",
+    "basis": "Extends a relation after a role expression. A reading specific to Asteril.",
+    "status": "convention",
+    "version": "0.3",
+    "sources": [
+      "https://gaberil.lorepunk.ai/word/na"
+    ]
+  },
+  {
+    "form": "mihu",
+    "role": "pronoun",
+    "reading": "we excluding the addressee",
+    "basis": "The contrast with tumi appears in text 576.",
+    "status": "inherited",
+    "version": "0.3",
+    "sources": [
+      "https://gaberil.lorepunk.ai/word/mihu",
+      "https://gaberil.lorepunk.ai/said/576"
+    ]
+  },
+  {
+    "form": "tumi",
+    "role": "pronoun",
+    "reading": "we including the addressee",
+    "basis": "The contrast with mihu appears in text 576.",
+    "status": "inherited",
+    "version": "0.3",
+    "sources": [
+      "https://gaberil.lorepunk.ai/word/tumi",
+      "https://gaberil.lorepunk.ai/said/576"
+    ]
+  },
+  {
+    "form": "an",
+    "role": "base",
+    "reading": "and",
+    "basis": "Coordinates the two names on the slip.",
+    "status": "inherited",
+    "version": "0.3",
+    "sources": [
+      "https://gaberil.lorepunk.ai/word/an"
+    ]
   }
 ]

@@ -1,0 +1,344 @@
+{
+  "an": {
+    "topic": "Grammar",
+    "gloss": "and",
+    "note": "Bo an Cy names the two keepers. Pra miva tells us how they take over the duty.",
+    "kind": "Dictionary"
+  },
+  "angi": {
+    "topic": "Things",
+    "gloss": "wind",
+    "note": "Ari lets a single noun carry a whole line of weather.",
+    "kind": "Dictionary"
+  },
+  "apu": {
+    "topic": "Things",
+    "gloss": "fire",
+    "note": "The opening couplet of Asteril promises to keep a fire for the next keeper.",
+    "kind": "Dictionary"
+  },
+  "ari": {
+    "topic": "People",
+    "gloss": "Ari · first writer",
+    "note": "The keeper who writes a name twice. The next letter addresses Ari directly.",
+    "kind": "Story name"
+  },
+  "bacu": {
+    "topic": "Things",
+    "gloss": "house",
+    "note": "In the first dialogue, two keepers describe this house at different times.",
+    "kind": "Dictionary"
+  },
+  "bo": {
+    "topic": "People",
+    "gloss": "Bo · second writer",
+    "note": "Bo reads two names in the ledger and searches for one.",
+    "kind": "Story name"
+  },
+  "buka": {
+    "topic": "Time",
+    "gloss": "tomorrow",
+    "note": "Buka mive skri is possible. Your predecessor can write tomorrow.",
+    "kind": "Dictionary"
+  },
+  "cy": {
+    "topic": "People",
+    "gloss": "Cy · third writer",
+    "note": "Cy writes to Bo. The scene in Cy’s memory comes from Ari.",
+    "kind": "Story name"
+  },
+  "dobari": {
+    "topic": "Time",
+    "gloss": "now",
+    "note": "In Cy’s second line of weather the word brings us back into the room.",
+    "kind": "Dictionary"
+  },
+  "dormi": {
+    "topic": "Actions",
+    "gloss": "sleep",
+    "note": "A verb can stand alone as a request. Here it is the only instruction the new watch gives the old one.",
+    "kind": "Dictionary"
+  },
+  "duba": {
+    "topic": "Judgment",
+    "gloss": "I doubt it",
+    "note": "With duba ke I question a claim. To say something did not happen, put ni in the claim itself.",
+    "kind": "New use"
+  },
+  "e": {
+    "topic": "Grammar",
+    "gloss": "is · are",
+    "note": "Links the house to a description in hu bacu e paxa.",
+    "kind": "Dictionary"
+  },
+  "faki": {
+    "topic": "Actions",
+    "gloss": "do",
+    "note": "Faki ji means “do this”. A useful test when the only thing we want to change is who did it.",
+    "kind": "Dictionary"
+  },
+  "ha": {
+    "topic": "Grammar",
+    "gloss": "already done",
+    "note": "Marks a completed action here. The writing is already on the page when Bo recalls it.",
+    "kind": "New use"
+  },
+  "hu": {
+    "topic": "Grammar",
+    "gloss": "the · it",
+    "note": "Before a noun it can point to a familiar thing. On its own in Cy’s question, it stands for the rain.",
+    "kind": "Dictionary"
+  },
+  "ilo": {
+    "topic": "People",
+    "gloss": "the “I” inside a memory",
+    "note": "Stand behind the eyes in the scene. The word leaves open whether that person is the present speaker, the donor or someone else.",
+    "kind": "New form"
+  },
+  "ji": {
+    "topic": "Grammar",
+    "gloss": "this",
+    "note": "In skri ji, the writer can point to the very inscription in front of you.",
+    "kind": "Dictionary"
+  },
+  "kami": {
+    "topic": "Things",
+    "gloss": "hand",
+    "note": "In mi kami the owner comes first. In hu kio na mi the owner follows na. These letters use both patterns.",
+    "kind": "Dictionary"
+  },
+  "kapo": {
+    "topic": "Time",
+    "gloss": "yesterday",
+    "note": "Kapo mi skri dates the writing. Mive skri identifies the writer by their role.",
+    "kind": "Dictionary"
+  },
+  "ke": {
+    "topic": "Grammar",
+    "gloss": "end of the introduction",
+    "note": "What comes before ke tells how the speaker learned something or how they judge it. What follows is the claim.",
+    "kind": "New form"
+  },
+  "kepa": {
+    "topic": "Actions",
+    "gloss": "hold · keep",
+    "note": "With paper, this can be a grip. With a fire, it can be the work of keeping it alive.",
+    "kind": "Dictionary"
+  },
+  "kera": {
+    "topic": "Actions",
+    "gloss": "look for",
+    "note": "Bo is searching. The line leaves us wondering whether the name is there.",
+    "kind": "Dictionary"
+  },
+  "kika": {
+    "topic": "Evidence",
+    "gloss": "hear · by hearing",
+    "note": "In the letters, someone hears the rain. Before ke, use this for hearing the event itself. A report takes salaze.",
+    "kind": "New use"
+  },
+  "kio": {
+    "topic": "Things",
+    "gloss": "name",
+    "note": "Asteril lets the Gaberil verb “to name” stand for a name. Give the two vowels a beat each.",
+    "kind": "New use"
+  },
+  "kredi": {
+    "topic": "Judgment",
+    "gloss": "I accept it",
+    "note": "The speaker takes the claim to be true. Another person can read the same evidence and doubt it.",
+    "kind": "New use"
+  },
+  "leka": {
+    "topic": "Evidence",
+    "gloss": "read · from a record",
+    "note": "In mi leka, the speaker reads. At the beginning of leka ke, a record is the basis of the claim.",
+    "kind": "New use"
+  },
+  "lo": {
+    "topic": "Grammar",
+    "gloss": "in",
+    "note": "Ari locates a name in the ledger and a sheet of paper in a hand.",
+    "kind": "Dictionary"
+  },
+  "ma": {
+    "topic": "Grammar",
+    "gloss": "yes or no?",
+    "note": "Asteril puts this at the end of a statement to ask a question. Cy’s invitation supplies the English “too”.",
+    "kind": "New use"
+  },
+  "meimei": {
+    "topic": "Judgment",
+    "gloss": "I allow the possibility",
+    "note": "I leave room for this to be true. Give each written vowel a separate beat.",
+    "kind": "New use"
+  },
+  "mi": {
+    "topic": "People",
+    "gloss": "I · me",
+    "note": "Follow the writer. In Ari’s letter this means Ari. In a reply, it moves to the person answering.",
+    "kind": "Dictionary"
+  },
+  "mihu": {
+    "topic": "People",
+    "gloss": "we, excluding you",
+    "note": "A crew can use this about themselves when speaking to someone ashore. Compare tumi.",
+    "kind": "Dictionary"
+  },
+  "miri": {
+    "topic": "People",
+    "gloss": "an earlier self of mine",
+    "note": "I claim that the earlier person was me. That claim can survive a gap in my memory. Read this as one whole word.",
+    "kind": "New form"
+  },
+  "miru": {
+    "topic": "Evidence",
+    "gloss": "see · by sight",
+    "note": "Miru ke puts the speaker at the scene as an eyewitness. A later reader of the witness’s words can say leka ke.",
+    "kind": "New use"
+  },
+  "miva": {
+    "topic": "People",
+    "gloss": "my successor",
+    "note": "mi + -va. Whoever takes my role next. Ari can address them before knowing their name.",
+    "kind": "Derived"
+  },
+  "mive": {
+    "topic": "People",
+    "gloss": "my predecessor",
+    "note": "mi + -ve. The one who held my role just before me. A keeper may stand two watches in a row.",
+    "kind": "Derived"
+  },
+  "na": {
+    "topic": "Grammar",
+    "gloss": "of · from",
+    "note": "Kio na mi is “my name”. Rikoda na Ari is a memory passed on by Ari. Position supplies the difference.",
+    "kind": "New use"
+  },
+  "ni": {
+    "topic": "Grammar",
+    "gloss": "no · not",
+    "note": "Put it before what you deny. Mi ni skri means “I do not write”.",
+    "kind": "New use"
+  },
+  "nidu": {
+    "topic": "Actions",
+    "gloss": "need",
+    "note": "Cy changes the object from hu, it, to tu, you.",
+    "kind": "Dictionary"
+  },
+  "ope": {
+    "topic": "People",
+    "gloss": "operator",
+    "note": "A role. Its next holder is opeva and its previous holder is opeve.",
+    "kind": "Dictionary"
+  },
+  "paxa": {
+    "topic": "Things",
+    "gloss": "open",
+    "note": "With hu bacu e paxa the house is open. Add ni before e to deny that it is open.",
+    "kind": "Dictionary"
+  },
+  "pra": {
+    "topic": "Grammar",
+    "gloss": "a pair of",
+    "note": "Before miva, two people take the same duty together. Gaberil offers a word for a pair. Asteril tries applying it to the next holders of one role.",
+    "kind": "New use"
+  },
+  "pukogaze": {
+    "topic": "Things",
+    "gloss": "paper",
+    "note": "Ari holds a sheet while writing. Compare the thing held with the hand holding it.",
+    "kind": "Dictionary"
+  },
+  "rikoda": {
+    "topic": "Evidence",
+    "gloss": "remember · recall",
+    "note": "Mi rikoda hu means “I remember it”. Before ke, the verb introduces a recollection. Add na and a donor to say how it reached you.",
+    "kind": "New use"
+  },
+  "ro": {
+    "topic": "Grammar",
+    "gloss": "for",
+    "note": "Ro tu dedicates an action to the listener or reader.",
+    "kind": "Dictionary"
+  },
+  "sabi": {
+    "topic": "Judgment",
+    "gloss": "know · I claim to know",
+    "note": "A speaker can claim knowledge without saying where it came from. Readers can challenge that claim.",
+    "kind": "New use"
+  },
+  "salaze": {
+    "topic": "Evidence",
+    "gloss": "by report",
+    "note": "Someone told me. Use this for a spoken account of a bell ringing. Hearing the bell itself takes kika.",
+    "kind": "New use"
+  },
+  "seluna": {
+    "topic": "Things",
+    "gloss": "ledger",
+    "note": "The shared register in the watch house. It can hold two names even when the memory offers a single viewpoint.",
+    "kind": "Dictionary"
+  },
+  "skri": {
+    "topic": "Actions",
+    "gloss": "write",
+    "note": "A writer can skri ji, write this, or skri hu kio, write the name. Keep the three sounds at the beginning together.",
+    "kind": "Dictionary"
+  },
+  "skrivelo": {
+    "topic": "Things",
+    "gloss": "a note for the next to wake",
+    "note": "A message meant to outlast a break in awareness. A keeper might find one beside the log.",
+    "kind": "Dictionary"
+  },
+  "sobavi": {
+    "topic": "Judgment",
+    "gloss": "my hunch",
+    "note": "I offer a tentative guess. The source, if given, comes first.",
+    "kind": "New use"
+  },
+  "soca": {
+    "topic": "Evidence",
+    "gloss": "by inference",
+    "note": "The pages are wet, so I infer rain. I can mark that step even if I feel quite sure.",
+    "kind": "New use"
+  },
+  "susi": {
+    "topic": "Things",
+    "gloss": "key",
+    "note": "A brass key here. Holding it lets Bo open a drawer. The slip of paper tells us who is to keep the ledger.",
+    "kind": "Dictionary"
+  },
+  "tu": {
+    "topic": "People",
+    "gloss": "you",
+    "note": "The person addressed. In Bo’s letter this is Ari. In Cy’s it is Bo. Follow the addressee in dialogue.",
+    "kind": "Dictionary"
+  },
+  "tumi": {
+    "topic": "People",
+    "gloss": "we, including you",
+    "note": "Cy closes by drawing Bo into the word “we”. Six of the 54 Gaberil texts end with tumi alone.",
+    "kind": "Dictionary"
+  },
+  "ula": {
+    "topic": "Things",
+    "gloss": "rain",
+    "note": "Cy hears it twice, once inside a received memory and once in the present.",
+    "kind": "Dictionary"
+  },
+  "wea": {
+    "topic": "People",
+    "gloss": "someone unknown",
+    "note": "After rikoda na, this marks a missing name in the chain of transfer. The speaker still claims a transfer.",
+    "kind": "New use"
+  },
+  "zoi": {
+    "topic": "Grammar",
+    "gloss": "two",
+    "note": "The number goes before kio in Bo’s count. The noun stays the same.",
+    "kind": "New use"
+  }
+}

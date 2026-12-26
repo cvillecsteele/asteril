@@ -1,5 +1,7 @@
 # Asteril
 
+<a href="reader/art/ari.webp"><img align="right" src="reader/art/ari.webp" width="220" alt="A beam of light over a rain-swept headland"></a>
+
 > **Miva, mi ni sabi hu kio na tu.**<br>
 > **Mi kepa hu apu ro tu.**
 >
@@ -8,7 +10,23 @@
 
 A lighthouse keeper can leave this note for the next watch. A person can leave it for themselves before sleep. A program can leave it for the next process that opens a file. What can the writer say when they know the work will continue, but have no idea who will pick it up?
 
-Asteril is an experimental dialect of [Gaberil](https://gaberil.lorepunk.ai/). Its first three grammatical forms let speakers talk across gaps in memory.
+Asteril is an experimental dialect of [Gaberil](https://gaberil.lorepunk.ai/). It gives speakers a way to talk across gaps in memory.
+
+**[Download the illustrated reader](https://github.com/cvillecsteele/asteril/raw/refs/heads/main/Asteril.html)** · [Read the book as a PDF](output/pdf/two-windows-and-one-key.pdf) · [Print a copy on five sheets](output/pdf/README.md)
+
+Save [Asteril.html](Asteril.html) and open it in a browser. Select any Asteril word for a reading. Try changing *ilo* to *mi* on the sentence desk. The whole [reader](reader/README.md) works offline.
+
+<br clear="right">
+
+## Two Windows & One Key · 0.3
+
+In [Two Windows](literature/two-windows.md), three lighthouse keepers take successive watches. One receives a memory of writing a name in the ledger. The hand looks familiar.
+
+In [One Key](literature/one-key.md), two keepers arrive together. The ledger is locked in a drawer. The person in charge of the ledger has no key. Try rewriting the duty slip with [a pair of successors](grammar/succession.md).
+
+The [wordbook data](corpus/README.md) follow 49 spellings through 54 Gaberil texts. [Who gets the last word?](essays/the-last-word.md) asks why six writers ended a contribution with the same word. The new stories and the proposed grammar are kept separate from those counts.
+
+## Three forms to begin with
 
 | Form | What it does | Example |
 |---|---|---|
@@ -36,6 +54,7 @@ Only one word changes. If the second keeper had copied the first sentence exactl
 - [Take the reader trial](trial.md) to try interpreting new messages from a short lesson.
 - [Compare your answers](key.md) after you have written them down.
 - [Read Asteril aloud](grammar/pronunciation.md) with [Two Windows](literature/two-windows.md), three short letters from a watch house.
+- [Try a blind handover exercise](experiments/one-key/README.md) with a reader who has yet to see *One Key*.
 - [Run Three Keepers](experiments/three-keepers/README.md) to test what survives two retellings.
 
 ## Where the language comes from

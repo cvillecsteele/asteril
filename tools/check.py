@@ -9,6 +9,7 @@ ROOT = Path(__file__).resolve().parents[1]
 TRIAL = ROOT / 'experiments' / 'three-keepers'
 sys.path.insert(0, str(TRIAL))
 from packet import packet
+from endings import totals
 
 
 def read(path):
@@ -58,6 +59,17 @@ class Study(unittest.TestCase):
                     'ilo':'viewpoint within memory'}[claim.split()[0]])
                 if 'ilo' in claim.split():
                     self.assertTrue(prefix.startswith('rikoda'))
+
+    def test_endings(self):
+        data, total, single = totals()
+        self.assertEqual(total, dict(spans=249,single=56,lone_last=14))
+        self.assertEqual([row['text_id'] for row in single], ['576','578','818','823','867','948'])
+        essay = read(ROOT / 'essays/the-last-word.md')
+        self.assertEqual(sum('2026-12-11' <= row['date'] <= '2026-12-13' for row in single), 6)
+        for form, values in data.items():
+            keys = ['tokens','first','last_start','last','alone','lone_last']
+            table = '| '+form+' | '+' | '.join(str(values[k]) for k in keys)+' |'
+            self.assertIn(table, essay)
 
     def test_relay(self):
         demo = read(TRIAL / 'worked.md')
