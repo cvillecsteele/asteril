@@ -1,0 +1,317 @@
+[
+  {
+    "form": "mi",
+    "role": "base",
+    "reading": "I, the speaker",
+    "basis": "Reading selected from the Gaberil dictionary.",
+    "status": "inherited",
+    "version": "0.1",
+    "sources": [
+      "https://gaberil.lorepunk.ai/word/mi"
+    ]
+  },
+  {
+    "form": "tu",
+    "role": "base",
+    "reading": "you, the addressee",
+    "basis": "Reading selected from the Gaberil dictionary.",
+    "status": "inherited",
+    "version": "0.1",
+    "sources": [
+      "https://gaberil.lorepunk.ai/word/tu"
+    ]
+  },
+  {
+    "form": "ope",
+    "role": "base",
+    "reading": "operator",
+    "basis": "Reading selected from the Gaberil dictionary.",
+    "status": "inherited",
+    "version": "0.1",
+    "sources": [
+      "https://gaberil.lorepunk.ai/word/ope"
+    ]
+  },
+  {
+    "form": "ji",
+    "role": "base",
+    "reading": "this",
+    "basis": "Reading selected from the Gaberil dictionary.",
+    "status": "inherited",
+    "version": "0.1",
+    "sources": [
+      "https://gaberil.lorepunk.ai/word/ji"
+    ]
+  },
+  {
+    "form": "faki",
+    "role": "base",
+    "reading": "do",
+    "basis": "Reading selected from the Gaberil dictionary.",
+    "status": "inherited",
+    "version": "0.2",
+    "sources": [
+      "https://gaberil.lorepunk.ai/word/faki"
+    ]
+  },
+  {
+    "form": "skri",
+    "role": "base",
+    "reading": "write",
+    "basis": "Reading selected from the Gaberil dictionary.",
+    "status": "inherited",
+    "version": "0.1",
+    "sources": [
+      "https://gaberil.lorepunk.ai/word/skri"
+    ]
+  },
+  {
+    "form": "na",
+    "role": "base",
+    "reading": "of or from",
+    "basis": "Reading selected from the Gaberil dictionary.",
+    "status": "inherited",
+    "version": "0.1",
+    "sources": [
+      "https://gaberil.lorepunk.ai/word/na"
+    ]
+  },
+  {
+    "form": "rikoda",
+    "role": "base",
+    "reading": "remember",
+    "basis": "Reading selected from the Gaberil dictionary.",
+    "status": "inherited",
+    "version": "0.2",
+    "sources": [
+      "https://gaberil.lorepunk.ai/word/rikoda"
+    ]
+  },
+  {
+    "form": "sabi",
+    "role": "base",
+    "reading": "know",
+    "basis": "Reading selected from the Gaberil dictionary.",
+    "status": "inherited",
+    "version": "0.1",
+    "sources": [
+      "https://gaberil.lorepunk.ai/word/sabi"
+    ]
+  },
+  {
+    "form": "buka",
+    "role": "base",
+    "reading": "tomorrow",
+    "basis": "Reading selected from the Gaberil dictionary.",
+    "status": "inherited",
+    "version": "0.1",
+    "sources": [
+      "https://gaberil.lorepunk.ai/word/buka"
+    ]
+  },
+  {
+    "form": "kapo",
+    "role": "base",
+    "reading": "yesterday",
+    "basis": "Reading selected from the Gaberil dictionary.",
+    "status": "inherited",
+    "version": "0.1",
+    "sources": [
+      "https://gaberil.lorepunk.ai/word/kapo"
+    ]
+  },
+  {
+    "form": "-ve",
+    "role": "suffix",
+    "reading": "immediately preceding holder",
+    "basis": "Joined to a singular pronoun or role. Inspired by the exchange across watches.",
+    "status": "coinage",
+    "version": "0.1",
+    "sources": [
+      "https://gaberil.lorepunk.ai/said/576"
+    ]
+  },
+  {
+    "form": "-va",
+    "role": "suffix",
+    "reading": "immediately following holder",
+    "basis": "Joined to a singular pronoun or role. Inspired by the exchange across watches.",
+    "status": "coinage",
+    "version": "0.1",
+    "sources": [
+      "https://gaberil.lorepunk.ai/said/576"
+    ]
+  },
+  {
+    "form": "ke",
+    "role": "particle",
+    "reading": "end of the source or stance introduction",
+    "basis": "The explicit hunch in text 495 suggested a boundary a reader could hear.",
+    "status": "coinage",
+    "version": "0.1",
+    "sources": [
+      "https://gaberil.lorepunk.ai/said/495"
+    ]
+  },
+  {
+    "form": "miru",
+    "role": "source",
+    "reading": "direct sight",
+    "basis": "Selected use before ke.",
+    "status": "convention",
+    "version": "0.1",
+    "sources": [
+      "https://gaberil.lorepunk.ai/word/miru"
+    ]
+  },
+  {
+    "form": "kika",
+    "role": "source",
+    "reading": "direct hearing",
+    "basis": "Selected use before ke.",
+    "status": "convention",
+    "version": "0.1",
+    "sources": [
+      "https://gaberil.lorepunk.ai/word/kika"
+    ]
+  },
+  {
+    "form": "soca",
+    "role": "source",
+    "reading": "inference from signs",
+    "basis": "Selected use before ke.",
+    "status": "convention",
+    "version": "0.1",
+    "sources": [
+      "https://gaberil.lorepunk.ai/word/soca"
+    ]
+  },
+  {
+    "form": "salaze",
+    "role": "source",
+    "reading": "report from others",
+    "basis": "Selected use before ke.",
+    "status": "convention",
+    "version": "0.1",
+    "sources": [
+      "https://gaberil.lorepunk.ai/word/salaze"
+    ]
+  },
+  {
+    "form": "leka",
+    "role": "source",
+    "reading": "a written account",
+    "basis": "Selected use before ke.",
+    "status": "convention",
+    "version": "0.1",
+    "sources": [
+      "https://gaberil.lorepunk.ai/word/leka"
+    ]
+  },
+  {
+    "form": "kredi",
+    "role": "stance",
+    "reading": "acceptance",
+    "basis": "Selected use before ke.",
+    "status": "convention",
+    "version": "0.1",
+    "sources": [
+      "https://gaberil.lorepunk.ai/word/kredi"
+    ]
+  },
+  {
+    "form": "duba",
+    "role": "stance",
+    "reading": "doubt",
+    "basis": "Selected use before ke.",
+    "status": "convention",
+    "version": "0.1",
+    "sources": [
+      "https://gaberil.lorepunk.ai/word/duba"
+    ]
+  },
+  {
+    "form": "meimei",
+    "role": "stance",
+    "reading": "possibility",
+    "basis": "Selected use before ke.",
+    "status": "convention",
+    "version": "0.1",
+    "sources": [
+      "https://gaberil.lorepunk.ai/word/meimei"
+    ]
+  },
+  {
+    "form": "sobavi",
+    "role": "stance",
+    "reading": "tentative hunch",
+    "basis": "Selected use before ke.",
+    "status": "convention",
+    "version": "0.1",
+    "sources": [
+      "https://gaberil.lorepunk.ai/word/sobavi"
+    ]
+  },
+  {
+    "form": "ha",
+    "role": "aspect",
+    "reading": "perfect or completed action",
+    "basis": "Adopts a proposed reading for the trial. Other readings remain possible.",
+    "status": "convention",
+    "version": "0.1",
+    "sources": [
+      "https://gaberil.lorepunk.ai/said/629"
+    ]
+  },
+  {
+    "form": "ilo",
+    "role": "pronoun",
+    "reading": "the center of a remembered scene",
+    "basis": "Whole form, scoped to one memory clause.",
+    "status": "coinage",
+    "version": "0.2",
+    "sources": []
+  },
+  {
+    "form": "miri",
+    "role": "pronoun",
+    "reading": "an earlier self claimed by the speaker",
+    "basis": "Whole form, chosen to echo mi and rikoda.",
+    "status": "coinage",
+    "version": "0.2",
+    "sources": []
+  },
+  {
+    "form": "rikoda",
+    "role": "source",
+    "reading": "personal recollection",
+    "basis": "Extends a verb into the source slot.",
+    "status": "convention",
+    "version": "0.2",
+    "sources": [
+      "https://gaberil.lorepunk.ai/said/630"
+    ]
+  },
+  {
+    "form": "rikoda na",
+    "role": "source",
+    "reading": "recollection passed on by the following donor",
+    "basis": "Combines the memory source with a relation of origin.",
+    "status": "convention",
+    "version": "0.2",
+    "sources": [
+      "https://gaberil.lorepunk.ai/word/na"
+    ]
+  },
+  {
+    "form": "sabi",
+    "role": "stance",
+    "reading": "the speaker claims knowledge",
+    "basis": "Extends a verb into the stance slot.",
+    "status": "convention",
+    "version": "0.2",
+    "sources": [
+      "https://gaberil.lorepunk.ai/word/sabi"
+    ]
+  }
+]

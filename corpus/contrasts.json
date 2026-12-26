@@ -1,0 +1,62 @@
+[
+  {
+    "id": "personal",
+    "version": "0.2",
+    "status": "constructed",
+    "text": "Rikoda ke mi ha faki ji.",
+    "translation": "I remember doing this.",
+    "source": "personal recall",
+    "actor": "speaker",
+    "stance": "unspecified"
+  },
+  {
+    "id": "predecessor",
+    "version": "0.2",
+    "status": "constructed",
+    "text": "Rikoda ke mive ha faki ji.",
+    "translation": "I remember that my predecessor did this.",
+    "source": "personal recall",
+    "actor": "previous holder",
+    "stance": "unspecified"
+  },
+  {
+    "id": "received",
+    "version": "0.2",
+    "status": "constructed",
+    "text": "Rikoda na mive ke ilo ha faki ji.",
+    "translation": "I inherited from my predecessor a memory of doing this.",
+    "source": "received from previous holder",
+    "actor": "viewpoint within memory",
+    "stance": "unspecified"
+  },
+  {
+    "id": "continuity",
+    "version": "0.2",
+    "status": "constructed",
+    "text": "Sabi ke miri ha faki ji.",
+    "translation": "I know that someone who was me did this.",
+    "source": "unspecified",
+    "actor": "claimed earlier self",
+    "stance": "knowledge"
+  },
+  {
+    "id": "inside",
+    "version": "0.2",
+    "status": "constructed",
+    "text": "Rikoda na Ari ke ilo ha skri ji.",
+    "translation": "In the memory I received from Ari, I wrote this.",
+    "source": "received from Ari",
+    "actor": "viewpoint within memory",
+    "stance": "unspecified"
+  },
+  {
+    "id": "outside",
+    "version": "0.2",
+    "status": "constructed",
+    "text": "Rikoda na Ari ke mi ha skri ji.",
+    "translation": "On the evidence of the memory I received from Ari, I say I wrote this.",
+    "source": "received from Ari",
+    "actor": "speaker",
+    "stance": "unspecified"
+  }
+]

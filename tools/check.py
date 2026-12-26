@@ -1,0 +1,84 @@
+"""Check Asteril documents and the trial packets offline."""
+import json
+from pathlib import Path
+import re
+import sys
+import unittest
+
+ROOT = Path(__file__).resolve().parents[1]
+TRIAL = ROOT / 'experiments' / 'three-keepers'
+sys.path.insert(0, str(TRIAL))
+from packet import packet
+
+
+def read(path):
+    return path.read_text(encoding='utf-8')
+
+
+class Study(unittest.TestCase):
+    def test_links(self):
+        for path in ROOT.rglob('*.md'):
+            for link in re.findall(r'\]\(([^)]+)\)', read(path)):
+                if link.startswith('https://'):
+                    continue
+                rel, _, anchor = link.partition('#')
+                target = (path.parent / rel).resolve() if rel else path
+                self.assertTrue(target.is_relative_to(ROOT) and target.is_file(), link)
+                if anchor:
+                    headings = re.findall(r'^#+ (.*)$', read(target), re.M)
+                    self.assertIn(anchor, [re.sub(r'[^\w -]', '', h.lower()).replace(' ', '-') for h in headings])
+
+    def test_contrasts(self):
+        entries = json.loads(read(ROOT / 'lexicon/asteril.json'))
+        roles = {(row['form'], row['role']) for row in entries}
+        self.assertEqual(len(roles), len(entries))
+        for row in entries:
+            self.assertIn(row['status'], ['coinage', 'inherited', 'convention'])
+            self.assertTrue(row['reading'] and row['basis'] and row['version'])
+        forms = {x for x, _ in roles}
+        self.assertIn(('mi','base'), roles)
+        self.assertIn(('-ve','suffix'), roles)
+        examples = json.loads(read(ROOT / 'corpus/contrasts.json'))
+        self.assertEqual(len({e['id'] for e in examples}), 6)
+        essay = read(ROOT / 'essays/on-person-memory-and-continuity.md')
+        for ex in examples:
+            with self.subTest(example=ex['id']):
+                self.assertEqual(ex['status'], 'constructed')
+                self.assertIn(ex['text'], essay)
+                self.assertIn(ex['translation'], essay)
+                prefix, claim = ex['text'].lower().rstrip('.').split(' ke ')
+                self.assertIn((prefix.split(' na ')[0], 'stance' if prefix=='sabi' else 'source'), roles)
+                self.assertFalse(set((prefix+' '+claim).split()) - forms - {'ari','mive'})
+                self.assertEqual(ex['stance'], 'knowledge' if prefix=='sabi' else 'unspecified')
+                self.assertEqual(ex['source'], {
+                    'rikoda':'personal recall','rikoda na ari':'received from Ari',
+                    'rikoda na mive':'received from previous holder','sabi':'unspecified'}[prefix])
+                self.assertEqual(ex['actor'], {
+                    'mi':'speaker','mive':'previous holder','miri':'claimed earlier self',
+                    'ilo':'viewpoint within memory'}[claim.split()[0]])
+                if 'ilo' in claim.split():
+                    self.assertTrue(prefix.startswith('rikoda'))
+
+    def test_relay(self):
+        demo = read(TRIAL / 'worked.md')
+        first, second = [s.replace('<br>', '').replace('> ', '') for s in
+                         re.findall(r'(?m)(^> .*?(?:\n> .*?)*)$', demo)]
+        self.assertEqual((len(first.split()), len(second.split())), (17, 48))
+        for role, note in [('ari', None), ('bo', first), ('cy', second)]:
+            result = packet(role, note)
+            self.assertIn(read(TRIAL / 'lesson.md').strip(), result)
+            for other in ['ari', 'bo', 'cy', 'scoring', 'worked']:
+                self.assertEqual(read(TRIAL / (other+'.md')).strip() in result, role == other)
+            if note:
+                self.assertTrue(result.endswith(note))
+        self.assertNotIn(first, packet('cy', 'Mi skri.'))
+
+    def test_packet_boundaries(self):
+        for role, note in [('ari','extra'), ('bo',None), ('cy',' '), ('cy','mi '*61), ('other',None)]:
+            with self.assertRaises(ValueError):
+                packet(role, note)
+        self.assertTrue(packet('bo','mi '*60).endswith('mi'))
+
+
+if __name__ == '__main__':
+    unittest.main(verbosity=2)

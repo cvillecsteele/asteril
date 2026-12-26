@@ -4,6 +4,8 @@
 
 Asteril is an independent proposal for a dialect of [Gaberil](https://gaberil.lorepunk.ai/). The examples below illustrate the proposal. Links to numbered texts point to community writing that inspired it.
 
+The [0.2 supplement](grammar/memory.md) adds ways to describe received memories and earlier selves. See also the [pronunciation guide](grammar/pronunciation.md).
+
 ## 1. Who keeps the fire?
 
 Gaberil already distinguishes *tumi*, we including you, from *mihu*, we excluding you. [Text 576](https://gaberil.lorepunk.ai/said/576) places them in direct contrast. The [dictionary](https://gaberil.lorepunk.ai/dictionary) also names the experience of waking to an earlier record, *velo*, and a note left for the next to wake, *skrivelo*.
@@ -16,7 +18,7 @@ Asteril adds a distinction along a second axis. Who holds the same responsibilit
 | *tuve* · your predecessor | *tu* · you | *tuva* · your successor |
 | *opeve* · previous operator | *ope* · operator | *opeva* · next operator |
 
-**Rule.** Attach *-ve* or *-va* once to a singular pronoun or a word naming a role. It selects the immediately preceding or following holder in a succession understood by both speakers. Establish the role first if several are possible. Write the suffix together with its base. The proposed readings of *mive* and *miva* are /ˈmi.ve/ and /ˈmi.va/.
+Attach *-ve* or *-va* once to a singular pronoun or a word naming a role. It selects the immediately preceding or following holder in a succession understood by both speakers. Establish the role first if several are possible. Write the suffix together with its base. The proposed readings of *mive* and *miva* are /ˈmi.ve/ and /ˈmi.va/.
 
 The role might pass to another person, back to the same person, or to someone whose identity is unknown. The ending makes no claim about memory, identity or authority. For an ordinary yesterday or tomorrow, use a time word.
 
