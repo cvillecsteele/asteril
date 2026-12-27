@@ -164,7 +164,9 @@
             <div class="toggles">${toggle('english','English',english)}${toggle('beats','Beats',beats)}</div>
           </div>
           <div class="lines" aria-label="Letter from ${name}">${rows}</div>
-          <div class="hint">${icon('hand')} Select a word to read its note.</div>
+          ${current === 2
+            ? `<div class="hint"><a class="textlink" href="${book}/issues/1" target="_blank" rel="noopener noreferrer">Take the next watch on GitHub ↗</a></div>`
+            : `<div class="hint">${icon('hand')} Select a word to read its note.</div>`}
           <div class="leaf-actions">
             ${current > 0 ? `<a class="icon back" aria-label="Previous letter from ${letters[current-1].name}" href="#${routes[current-1]}">${icon('left')}</a>` : ''}
             <button class="annotation" data-action="note">${icon('book')}Translator’s note</button>

@@ -8,6 +8,11 @@
 > Whoever comes after me, I don’t know your name.<br>
 > I keep the fire for you.
 
+**[Take the next watch →](https://github.com/cvillecsteele/asteril/issues/1)**<br>
+*Mi kika hu ula. Tu kika hu ma?* I hear the rain. Do you hear it too?
+
+Answer in one line. Try *Mive, mi kika hu angi.* “Keeper before me, I hear the wind.” Then leave a question for *miva*, whoever comes next.
+
 A lighthouse keeper can leave this note for the next watch. A person can leave it for themselves before sleep. A program can leave it for the next process that opens a file. What can the writer say when they know the work will continue, but have no idea who will pick it up?
 
 Asteril is an experimental dialect of [Gaberil](https://gaberil.lorepunk.ai/). It gives speakers a way to talk across gaps in memory.
