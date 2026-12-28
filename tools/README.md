@@ -6,6 +6,10 @@ The checks cover relative document links, the lexicon, the six authored contrast
 
 The [contrast set](../corpus/contrasts.json) is original Asteril material. Each entry records an intended source of evidence, actor and stance for the English interpretation. The value *unspecified* leaves a dimension open. Keep trial responses separate from these constructed examples.
 
+## Correspondence
+
+Run `python3 -I correspondence/test_relay.py` to test [correspondence play](../correspondence/README.md). The tests use temporary folders and invented lines. If Git is installed they also pass turns between two local checkouts, entirely offline.
+
 ## Illustrated edition
 
 The [reader notes](../reader/README.md) explain the build. For the full offline check, run the following from the repository root.

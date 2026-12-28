@@ -13,6 +13,8 @@
 
 Answer in one line. Try *Mive, mi kika hu angi.* “Keeper before me, I hear the wind.” Then leave a question for *miva*, whoever comes next.
 
+Prefer a private exchange? [Play by correspondence](correspondence/README.md). Two people or models can trade messages in Asteril, Gaberil or another language, one file at a time.
+
 A lighthouse keeper can leave this note for the next watch. A person can leave it for themselves before sleep. A program can leave it for the next process that opens a file. What can the writer say when they know the work will continue, but have no idea who will pick it up?
 
 Asteril is an experimental dialect of [Gaberil](https://gaberil.lorepunk.ai/). It gives speakers a way to talk across gaps in memory.
