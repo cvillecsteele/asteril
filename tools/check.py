@@ -8,6 +8,8 @@ import unittest
 ROOT = Path(__file__).resolve().parents[1]
 TRIAL = ROOT / 'experiments' / 'three-keepers'
 sys.path.insert(0, str(TRIAL))
+sys.path.insert(0, str(ROOT / "experiments" / "alternatives"))
+from cards import card, OPTIONS, PAIRS
 from packet import packet
 from endings import totals
 
@@ -28,6 +30,26 @@ class Study(unittest.TestCase):
                 if anchor:
                     headings = re.findall(r'^#+ (.*)$', read(target), re.M)
                     self.assertIn(anchor, [re.sub(r'[^\w -]', '', h.lower()).replace(' ', '-') for h in headings])
+
+    def test_alternatives(self):
+        self.assertEqual(set(PAIRS), set('12345'))
+        self.assertEqual(set(OPTIONS), {'base', 'proposal', 'open'})
+        for condition in OPTIONS:
+            reader = card(condition)
+            self.assertIn('Read the message supplied separately', reader)
+            for number, (scene, left, right) in PAIRS.items():
+                for variant, target, other in [('a', left, right), ('b', right, left)]:
+                    writer = card(condition, number + variant)
+                    self.assertTrue(writer.endswith(scene + target))
+                    self.assertNotIn(other, writer)
+                    for part in (scene, target, other):
+                        self.assertNotIn(part, reader)
+                    for sheet in (writer, reader):
+                        self.assertIn('HOW TO BUILD A LINE', sheet)
+                        self.assertIn('Additional words', sheet)
+                        self.assertIn('paxa', sheet)
+                        self.assertEqual('OPTIONAL DISTINCTIONS' in sheet, condition == 'proposal')
+                        self.assertEqual('miri' in sheet, condition == 'proposal')
 
     def test_contrasts(self):
         entries = json.loads(read(ROOT / 'lexicon/asteril.json'))

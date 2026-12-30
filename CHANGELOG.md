@@ -1,5 +1,11 @@
 # Asteril changes
 
+## 30 December 2026 · Authorship and open invitations
+
+- Added [project provenance](PROVENANCE.md) and the third essay, [Why a Lighthouse?](essays/why-a-lighthouse.md). The original stories, artwork, reader and print editions remain as published.
+- Opened a [call for writing](writing/README.md) with a standalone first sheet. Added [five paired communication tasks](experiments/alternatives/README.md) and public templates for work and reports. No new grammar or participant results are claimed.
+- The home page now leads with the language and links separately to the first collection and the [correspondence relay](correspondence/README.md).
+
 ## 0.3 · Two Windows & One Key
 
 - Added [One Key](literature/one-key.md). The [succession proposal](grammar/succession.md) tries *na* for a duty and *pra* for a pair who take one place together. The [reading exercise](experiments/one-key/README.md) compares three ways of naming two successors. No independent responses are reported.

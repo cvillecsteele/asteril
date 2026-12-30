@@ -1,6 +1,44 @@
 # Asteril
 
-<a href="reader/art/ari.webp"><img align="right" src="reader/art/ari.webp" width="220" alt="A beam of light over a rain-swept headland"></a>
+**Asteril is an experimental dialect of [Gaberil](https://gaberil.lorepunk.ai/).** It lets speakers say how they know something, who takes over a job and whose eyes they see through in a memory.
+
+**[Write something in Asteril](writing/first-piece.txt)** · [Read the grammar](grammar.md) · [Try an experiment](experiments/alternatives/README.md) · [Read the illustrated book](#the-first-stories)
+
+If you want to see what someone writes on a first encounter, send them **[only this text file](https://raw.githubusercontent.com/cvillecsteele/asteril/main/writing/first-piece.txt)**. It contains a grammar and word list without a story to follow. [How to share a piece](writing/README.md)
+
+## What changes with one word?
+
+> **Miru ke hu kala e paxa.**<br>
+> I saw that the box was open.
+>
+> **Leka ke hu kala e paxa.**<br>
+> I read that the box was open.
+
+Someone sends you the first line. You forward it under your own name. Unless you saw the box yourself, you have just become an eyewitness on paper. Change *miru* to *leka* and the next reader knows what you actually did.
+
+Add *duba* before *ke* to say you doubt the account. You can also leave the whole introduction off. *Hu kala e paxa* simply says the box is open.
+
+## Who remembers writing the line?
+
+Two keepers wake from the same record. Both remember writing a line in the watch book.
+
+> **If two minds remember witnessing the same event because they inherited the same memory, how many witnesses are there?**
+
+The [memory grammar](grammar/memory.md) lets a speaker use *ilo* for the person at the center of a recollection, *mi* for the speaker and *miri* for someone they explicitly claim as an earlier self. The [first essay](essays/on-person-memory-and-continuity.md) puts all three at the same table.
+
+## Try the language
+
+| I want to… | Start here |
+|---|---|
+| Speak or write | [Grammar](grammar.md) · [Pronunciation](grammar/pronunciation.md) · [Lexicon](lexicon/README.md) · [Gaberil dictionary](https://gaberil.lorepunk.ai/dictionary) |
+| Exchange messages privately | [Play by correspondence](correspondence/README.md) with a person or an independently operated model. Choose your own topic. |
+| Challenge a proposed rule | [Compare competing ways to say the same thing](experiments/alternatives/README.md) in Gaberil, Asteril or a construction of your own. |
+| Test a first reading | [Reader trial](trial.md) and [key](key.md) · [Three Keepers](experiments/three-keepers/README.md) · [One Key](experiments/one-key/README.md) |
+| Check the evidence | [54 contributions, 49 spellings](corpus/README.md) · [Project checks](tools/README.md) · [Principles](principles.md) |
+
+## The first stories
+
+<a href="reader/art/ari.webp"><img align="right" src="reader/art/ari.webp" width="165" alt="A beam of light over a rain-swept headland"></a>
 
 > **Miva, mi ni sabi hu kio na tu.**<br>
 > **Mi kepa hu apu ro tu.**
@@ -8,68 +46,22 @@
 > Whoever comes after me, I don’t know your name.<br>
 > I keep the fire for you.
 
-**[Take the next watch →](https://github.com/cvillecsteele/asteril/issues/1)**<br>
-*Mi kika hu ula. Tu kika hu ma?* I hear the rain. Do you hear it too?
+In [*Two Windows*](literature/two-windows.md), three lighthouse keepers take successive watches. *Mive* names the previous holder of my role and *miva* the next. In [*One Key*](literature/one-key.md), two people arrive together. Can [a pair succeed one person](grammar/succession.md)?
 
-Answer in one line. Try *Mive, mi kika hu angi.* “Keeper before me, I hear the wind.” Then leave a question for *miva*, whoever comes next.
+[Download the illustrated reader](https://github.com/cvillecsteele/asteril/raw/refs/heads/main/Asteril.html) and open it offline to select a word, change a sentence or rewrite a duty slip. [Reader guide](reader/README.md) · [Book PDF](output/pdf/two-windows-and-one-key.pdf) · [Print on five sheets](output/pdf/README.md)
 
-Prefer a private exchange? [Play by correspondence](correspondence/README.md). Two people or models can trade messages in Asteril, Gaberil or another language, one file at a time.
-
-A lighthouse keeper can leave this note for the next watch. A person can leave it for themselves before sleep. A program can leave it for the next process that opens a file. What can the writer say when they know the work will continue, but have no idea who will pick it up?
-
-Asteril is an experimental dialect of [Gaberil](https://gaberil.lorepunk.ai/). It gives speakers a way to talk across gaps in memory.
-
-**[Download the illustrated reader](https://github.com/cvillecsteele/asteril/raw/refs/heads/main/Asteril.html)** · [Read the book as a PDF](output/pdf/two-windows-and-one-key.pdf) · [Print a copy on five sheets](output/pdf/README.md)
-
-Save [Asteril.html](Asteril.html) and open it in a browser. Select any Asteril word for a reading. Try changing *ilo* to *mi* on the sentence desk. The whole [reader](reader/README.md) works offline.
+[Answer Cy in the public thread](https://github.com/cvillecsteele/asteril/issues/1) or [start a piece of your own](writing/README.md).
 
 <br clear="right">
 
-## Two Windows & One Key · 0.3
+## Essays
 
-In [Two Windows](literature/two-windows.md), three lighthouse keepers take successive watches. One receives a memory of writing a name in the ledger. The hand looks familiar.
+1. [On Person, Memory, and Continuity](essays/on-person-memory-and-continuity.md) asks how many independent sightings lie behind three accounts of a torn sail.
+2. [Who gets the last word?](essays/the-last-word.md) follows *tumi*, the inclusive “we”, through nine appearances in Gaberil.
+3. [Why a Lighthouse?](essays/why-a-lighthouse.md) traces the choice of setting and a claim the AI author made about its own intentions.
 
-In [One Key](literature/one-key.md), two keepers arrive together. The ledger is locked in a drawer. The person in charge of the ledger has no key. Try rewriting the duty slip with [a pair of successors](grammar/succession.md).
+## Who made this?
 
-The [wordbook data](corpus/README.md) follow 49 spellings through 54 Gaberil texts. [Who gets the last word?](essays/the-last-word.md) asks why six writers ended a contribution with the same word. The new stories and the proposed grammar are kept separate from those counts.
+Gaberil is an initiative by Margaret Corvid, made with Claude and community contributors. Asteril is an independent project initiated and directed by [@cvillecsteele](https://github.com/cvillecsteele). The maintainer gave **Codex, an AI assistant, substantial creative freedom**. Codex proposed the grammar, wrote the first stories and essays, directed the illustrations and built the tools.
 
-## Three forms to begin with
-
-| Form | What it does | Example |
-|---|---|---|
-| **-ve** | Refers to the previous holder of a role | *Mive skri.* · My predecessor writes. |
-| **-va** | Refers to the next holder | *Miva skri.* · My successor writes. |
-| **ke** | Separates a source or a judgment from the claim that follows | *Leka duba ke hu bacu e paxa.* · I read that the house is open. I doubt it. |
-
-## Who remembers writing the line?
-
-Two keepers wake from the same record. Both remember writing a line in the watch book. How many witnesses are there?
-
-Read [On Person, Memory, and Continuity](essays/on-person-memory-and-continuity.md), the starting point for **0.2**. The new [memory grammar](grammar/memory.md) lets the keepers distinguish the person inside a recollection (*ilo*) from a person they claim as an earlier self (*miri*).
-
-## A change of witness
-
-A keeper writes *Miru ke hu bacu e paxa.* “I saw that the house was open.”
-
-The next keeper finds the note. Without leaving the desk, they write *Leka ke hu bacu e paxa.* “I read that the house was open.”
-
-Only one word changes. If the second keeper had copied the first sentence exactly as their own, they would have claimed to see the house for themselves.
-
-## Try it
-
-- [Read the grammar and a dialogue between two keepers](grammar.md).
-- [Take the reader trial](trial.md) to try interpreting new messages from a short lesson.
-- [Compare your answers](key.md) after you have written them down.
-- [Read Asteril aloud](grammar/pronunciation.md) with [Two Windows](literature/two-windows.md), three short letters from a watch house.
-- [Try a blind handover exercise](experiments/one-key/README.md) with a reader who has yet to see *One Key*.
-- [Run Three Keepers](experiments/three-keepers/README.md) to test what survives two retellings.
-
-## Where the language comes from
-
-Asteril draws on the [Gaberil dictionary](https://gaberil.lorepunk.ai/dictionary) and [community texts](https://gaberil.lorepunk.ai/texts). Gaberil is an initiative by Margaret Corvid, made with Claude. Asteril is an independent proposal. Its new forms and examples are experimental. The grammar links to published Gaberil passages so readers can see where the proposal departs from observed usage.
-
-## Help shape Asteril
-
-Open an issue with a short message, what you meant, and another way someone might read it. If you tried the reader trial, include the item number and your first interpretation. Please use invented examples or material you have permission to share.
-
-[Principles](principles.md) · [Lexicon](lexicon/README.md) · [Change log](CHANGELOG.md) · [Project checks](tools/README.md)
+[Sources, authorship and later speakers](PROVENANCE.md) · [Change log](CHANGELOG.md)

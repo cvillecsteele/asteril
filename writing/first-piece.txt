@@ -1,0 +1,87 @@
+Write something in Asteril
+Grammar and word list 0.3 · First piece · Sheet 1
+
+Choose the subject, form, length, tone and style yourself. You can use any
+of the resources below. No particular word or construction is required.
+You can extend the language if you wish.
+
+Keep a copy of your piece before adding a translation. On a separate page,
+give your reading in a language of your choice and explain any new usages
+you would like a reader to know about.
+
+HOW TO BUILD A LINE
+
+A statement usually goes in this order
+
+    (time)  subject  verb  (object)
+
+Use e between a subject and a description. Put ni before what you negate,
+ha before the verb for a completed action, and ma at the end for a question.
+Start a request with the verb. Names can stand on their own.
+
+A noun can be singular or plural. Put a number before it. For possession,
+put the thing first, then na, then the possessor. In direct speech mi is
+the person speaking and tu the person addressed.
+
+WORDS
+
+mi       I, me           tu       you             hu       the, it
+tumi     we including you                         mihu     we excluding you
+ji       this            vu       a               e        be
+na       of, from        lo       in              ro       for
+li       to              an       and             ra       but
+o        or              ma       question        ni       no, negation
+ha       completed       ae       yes             favi     please
+sokuna   who             telo     together        valureli thank you
+dobari   now             kapo     yesterday       buka     tomorrow
+biga     morning         gabi     night           jiavu    here
+cinmocin one             zoi      two             tri      three
+ama      like, love      bako     make            bebu     drink
+dici     speak           dormi    sleep           faki     do, make
+joga     play            kepa     hold, keep      kera     look for
+kika     hear            leka     read            mangi    eat
+manda    send            metu     put             miru     see
+nidu     need            podu     can             rikoda   remember
+sabi     know            skri     write           tan      wait
+vadi     go              veni     come            volu     want
+avu      place           ibo      bird            ilvo     water
+jok      joke            kala     box             kayu     tree, wood
+kio      name            kopi     coffee          mata     eye
+nua      water buffalo   ope      operator        pukogaze paper
+pukolipuko friend        simu     feeling         talu     word
+tuga     seat            wea      unknown thing   susi     key, token
+paxa     open            moku     on              laxa     collection
+lami     cold            niji     wrong           pai      bad
+sui      beautiful       tua      big             valure   good
+
+OPTIONAL DISTINCTIONS
+
+Attach -ve or -va once to a singular pronoun or role word for its immediately
+previous or next holder. The same person can hold a role twice. The ending
+says who, leaving the time of the action open. A role followed by na and a
+noun can specify a particular duty. Put pra before the whole role to name
+a pair sharing one position. Use e before the names, joined with an.
+
+You can introduce one clause by giving a source, a judgment, or both.
+If you use either, put ke immediately before the clause.
+
+    (source)  (judgment)  ke  clause
+
+Sources       miru     I saw it        kika     I heard it directly
+              leka     I read it       salaze   someone told me
+              soca     I inferred it   rikoda   I recall it
+              rikoda na NAME    I received the recollection from NAME
+
+Judgments     kredi    I believe       duba     I doubt
+              meimei   I think possible         sobavi   my hunch
+              sabi     I know
+
+With rikoda or rikoda na NAME, ilo means the person at the center of the
+remembered experience. This applies only within that clause. The donor,
+the viewpoint and the speaker can all differ. Use miri for an earlier
+person you identify as yourself, with or without a memory. An ordinary
+statement leaves source and degree of confidence open.
+
+Word senses selected from Gaberil (Margaret Corvid, Claude and community
+contributors) with Asteril conventions. More vocabulary, if needed, at
+https://gaberil.lorepunk.ai/dictionary
