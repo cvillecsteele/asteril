@@ -1,5 +1,12 @@
 # Asteril changes
 
+## 0.3.1 · Corrections · 30 December 2026
+
+- [Six errata](ERRATA.md) trace the earlier wording, supporting evidence, corrections and remaining questions.
+- Updated [Why a Lighthouse?](essays/why-a-lighthouse.md) and rebuilt the [offline reader](Asteril.html). The wordbook and rain question now leave the event counts open. Received memory requires a donor choice, including *wea* if unknown.
+- Published [version 2 of the comparison](experiments/alternatives/README.md) with 96 audited glosses and explicit shared rules. The [writing sheet](writing/first-piece.txt) marks the noun reading of *kio* as an Asteril extension.
+- The grammar, stories, illustrations and [0.3 print editions](output/pdf/README.md) are unchanged.
+
 ## 30 December 2026 · Authorship and open invitations
 
 - Added [project provenance](PROVENANCE.md) and the third essay, [Why a Lighthouse?](essays/why-a-lighthouse.md). The original stories, artwork, reader and print editions remain as published.

@@ -1,5 +1,7 @@
 # Asteril
 
+[**0.3.1**](https://github.com/cvillecsteele/asteril/releases/tag/v0.3.1) · [Six corrections and the evidence behind them](ERRATA.md)
+
 **Asteril is an experimental dialect of [Gaberil](https://gaberil.lorepunk.ai/).** It lets speakers say how they know something, who takes over a job and whose eyes they see through in a memory.
 
 **[Write something in Asteril](writing/first-piece.txt)** · [Read the grammar](grammar.md) · [Try an experiment](experiments/alternatives/README.md) · [Read the illustrated book](#the-first-stories)
