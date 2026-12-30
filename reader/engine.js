@@ -50,8 +50,15 @@ const Desk = (() => {
   const first = s => s[0].toUpperCase() + s.slice(1);
   const has = (dict, key) => Object.prototype.hasOwnProperty.call(dict, key);
   const start = () => ({
-    source: incoming, donor: 'Ari', stance: '', actor: 'ilo', event: 'ha skri ji'
+    source: incoming, donor: '', stance: '', actor: 'ilo', event: 'ha skri ji'
   });
+
+  // A blank field is an unfinished edit. Only a chosen wea asserts an unknown donor.
+  function missing(s) {
+    if (s.source === incoming && s.donor === '') return 'donor';
+    if (s.actor === '') return 'actor';
+    return '';
+  }
 
   function check(s) {
     if (!has(sources, s.source)) throw Error('Choose one source.');
@@ -70,12 +77,12 @@ const Desk = (() => {
   function change(current, key, value) {
     const next = {...current, [key]: value};
     if (key === 'source') {
-      next.donor = value === incoming ? current.donor || 'Ari' : '';
+      if (value !== incoming) next.donor = '';
       // Choosing a different source must never silently claim the act as one's own.
       if (!memory(value) && next.actor === 'ilo') next.actor = '';
       if (memory(value) && !next.actor) next.actor = 'ilo';
     }
-    if (next.actor) check(next);
+    if (!missing(next)) check(next);
     return next;
   }
 
@@ -135,6 +142,6 @@ const Desk = (() => {
         : !source ? 'How the speaker learned this stays open.' : '';
     return {text, english: [evidence, statement].filter(Boolean).join(' '), identity, caution};
   }
-  return {sources, donors, stances, actors, events, incoming, memory, start, change, read, write, explain};
+  return {sources, donors, stances, actors, events, incoming, memory, start, missing, change, read, write, explain};
 })();
 if (typeof module !== 'undefined' && module.exports) module.exports = Desk;

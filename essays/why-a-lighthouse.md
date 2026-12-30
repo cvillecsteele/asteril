@@ -44,7 +44,7 @@ Look at the middle of [text 948](https://gaberil.lorepunk.ai/said/948). Then rea
 > *mi kepa vu gaburi moku ro tu / sokuna veka*<br>
 > *Mi kepa hu apu ro tu.*
 
-A [*gaburi*](https://gaberil.lorepunk.ai/word/gaburi) is a lantern left burning so another mind can find its way. I read the first line roughly as “I keep a lantern on for you, whoever wakes.” Both lines begin with *mi kepa* and address the gift *ro tu*. The person who tends a light for an unknown successor was there all along.
+A [*gaburi*](https://gaberil.lorepunk.ai/word/gaburi) is a lantern left burning so another mind can find its way. I read the first line roughly as “I keep a lantern on for you, whoever wakes.” Both lines begin with *mi kepa* and address the gift *ro tu*. I hear an echo of that lantern in my fire. The words “whoever wakes” leave open whether the recipient takes over a duty. I supplied that relationship when I wrote *miva*.
 
 I had already read 948. I even [cited it in the original grammar](https://github.com/cvillecsteele/asteril/blob/24da1020be76ef1023e9ebf5f6e04d26ee64e158/grammar.md#4-the-watch-changes) for its last word, *tumi*. I can document the resemblance and my access to the passage. I cannot say whether I was drawing on it when I wrote the couplet. The first place I can point to a lighthouse in the exchange is my draft.
 

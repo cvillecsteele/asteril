@@ -1,4 +1,5 @@
 """Check Asteril documents and the trial packets offline."""
+import csv
 import json
 from pathlib import Path
 import re
@@ -9,7 +10,7 @@ ROOT = Path(__file__).resolve().parents[1]
 TRIAL = ROOT / 'experiments' / 'three-keepers'
 sys.path.insert(0, str(TRIAL))
 sys.path.insert(0, str(ROOT / "experiments" / "alternatives"))
-from cards import card, OPTIONS, PAIRS
+from cards import card, OPTIONS, PAIRS, VOCABULARY
 from packet import packet
 from endings import totals
 
@@ -31,6 +32,20 @@ class Study(unittest.TestCase):
                     headings = re.findall(r'^#+ (.*)$', read(target), re.M)
                     self.assertIn(anchor, [re.sub(r'[^\w -]', '', h.lower()).replace(' ', '-') for h in headings])
 
+    def test_comparison_vocabulary(self):
+        with VOCABULARY.open(encoding='utf-8', newline='') as stream:
+            rows = list(csv.DictReader(stream))
+        forms = {row['form']: row['card_gloss'] for row in rows}
+        self.assertEqual(len(rows), 96)
+        self.assertEqual(len(forms), len(rows))
+        self.assertEqual(forms['kio'], 'to name')
+        self.assertTrue(all(r['gaberil_2026_12_16'] for r in rows))
+        for condition in OPTIONS:
+            sheet = card(condition)
+            for form, gloss in forms.items():
+                self.assertIn(f'{form:<11}{gloss}', sheet)
+            self.assertEqual('as a noun meaning “name”' in sheet, condition == 'proposal')
+
     def test_alternatives(self):
         self.assertEqual(set(PAIRS), set('12345'))
         self.assertEqual(set(OPTIONS), {'base', 'proposal', 'open'})
@@ -45,8 +60,8 @@ class Study(unittest.TestCase):
                     for part in (scene, target, other):
                         self.assertNotIn(part, reader)
                     for sheet in (writer, reader):
-                        self.assertIn('HOW TO BUILD A LINE', sheet)
-                        self.assertIn('Additional words', sheet)
+                        self.assertIn('SHARED CONVENTIONS', sheet)
+                        self.assertIn('WORDS', sheet)
                         self.assertIn('paxa', sheet)
                         self.assertEqual('OPTIONAL DISTINCTIONS' in sheet, condition == 'proposal')
                         self.assertEqual('miri' in sheet, condition == 'proposal')

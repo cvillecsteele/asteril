@@ -65,7 +65,28 @@ assert.throws(() => d.write(changed), /person/);
 assert.equal(d.write(d.change(changed, 'actor', 'miri')), 'Leka ke miri ha skri ji.');
 assert.equal(d.write(d.change(changed, 'source', 'rikoda')), 'Rikoda ke ilo ha skri ji.');
 assert.throws(() => d.change(changed, 'actor', 'ilo'), /memory/);
-assert.throws(() => d.write({...d.start(), source:'rikoda'}), /donor/);
+assert.throws(() => d.write({...d.start(), source:'rikoda', donor:'Bo'}), /donor/);
+assert.equal(d.missing(changed), 'actor');
+assert.equal(d.missing(d.start()), 'donor');
+assert.throws(() => d.explain(d.start()), /donor/);
+for (const donor of Object.keys(d.donors)) {
+  const original = d.change(d.start(), 'donor', donor);
+  assert.equal(d.missing(original), '');
+  assert.equal(d.write(original), `Rikoda na ${donor} ke ilo ha skri ji.`);
+  assert.equal(d.change(original, 'stance', 'duba').donor, donor);
+  for (const source of Object.keys(d.sources).filter(s => s !== d.incoming)) {
+    const away = d.change(original, 'source', source);
+    assert.equal(away.donor, '');
+    const back = d.change(away, 'source', d.incoming);
+    assert.equal(d.missing(back), 'donor');
+    assert.throws(() => d.write(back), /donor/);
+    const edited = d.change(back, 'actor', 'mi');
+    assert.equal(d.missing(edited), 'donor');
+    assert.equal(d.write(d.change(edited, 'donor', 'wea')), 'Rikoda na wea ke mi ha skri ji.');
+    assert.deepEqual(d.change(back, 'donor', donor), original);
+  }
+}
+assert.equal(d.missing(d.change(d.read(pairs[4].text), 'donor', '')), 'donor');
 // Check the exact inline program the portable file will run, without evaluating it.
 const html = fs.readFileSync(path.join(__dirname, '../Asteril.html'), 'utf8');
 const script = html.split('<script>')[1].split('</script>')[0];

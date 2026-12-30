@@ -25,7 +25,7 @@
   const link = (url, label) => `<a href="${url}" target="_blank" rel="noopener noreferrer">${label} ↗</a>`;
   const meta = [
     {roman:'I', caption:'The headland', alt:'A white lighthouse casts a golden beam across rain and a dark sea.',
-     note:'Ari writes the name twice in the letter. How many times did the pen touch the ledger? The repetition lets us hear two acts of writing, or the same act told twice.'},
+     note:'Ari twice describes writing a name. How many times did the pen touch the ledger? The repetition lets us hear two acts of writing, or the same act told twice.'},
     {roman:'II', caption:'The ledger', alt:'A lantern above an open ledger. Two marks on the page, two reflections in the glass.',
      note:'The first “I” in the English belongs to a memory. At “I read the ledger”, Bo steps outside that scene. The Asteril changes from ilo to mi at just that point.'},
     {roman:'III', caption:'Two windows', alt:'Through two rain-streaked panes, two small boats sail under a rising sun.',
@@ -120,11 +120,11 @@
     <p>Turn on <b>Beats</b>. Give every vowel one beat. Lean on the capitals. Say <i>kio</i> as <b>KI-o</b>, and <i>rikoda</i> as <b>ri-KO-da</b>. Give short words less emphasis. Names follow their owners.</p>
     <p>Say <i>c</i> as in <i>chair</i>, <i>j</i> as in <i>jam</i>, <i>x</i> as in <i>ship</i>, <i>ng</i> as in <i>sing</i>. Tap or trill the r. The slashes in a word note enclose a pronunciation in the International Phonetic Alphabet.</p>
     <h3>Try one change</h3>
-    <p>On the <a href="#desk">sentence desk</a>, pin the first reading. Change <i>ilo</i> to <i>mi</i>. You now claim the writing as your own. Now change only the source.</p>
+    <p>On the <a href="#desk">sentence desk</a>, choose who passed on the memory, then pin the first reading. Change <i>ilo</i> to <i>mi</i>. You now claim the writing as your own. Now change only the source.</p>
     <p>Browse the <a href="#words">wordbook</a> or try <a href="#practice">eight questions</a> about the story. Work stays in this window until you reload or close it.</p>`);
   }
   function about() {
-    modal(`<p class="label">Asteril · 0.3</p><h2 id="pop-title">About this edition</h2>
+    modal(`<p class="label">Asteril · 0.3.1</p><h2 id="pop-title">About this edition</h2>
     <p><i>Two Windows</i> and <i>One Key</i> are original stories in Asteril, an experimental dialect inspired by ${link(root,"Gaberil")} by Margaret Corvid with Claude. Asteril is an independent proposal.</p>
     <p>The letters and the rules for memory and pronunciation first appeared in Asteril 0.2. The story <i>One Key</i> and the experiment with paired successors appear in 0.3. The four illustrations were made for this edition with OpenAI image generation.</p>
     <h3>What the wordbook means</h3>
@@ -132,7 +132,7 @@
     <p>Counts refer to 54 community texts sampled in December 2026, with 804 word tokens. A count of zero means a dictionary headword did not occur in that sample. A positive count can include unrelated uses. The links beside a count open the dictionary and up to three texts online.</p>
     <h3>Colophon</h3>
     <p>This book works offline. It records no answers outside the current page. The desk and answer key illustrate intended readings. They cannot tell us how independent readers would interpret a line.</p>
-    <p class="links">${link(book,'Project')}${link(book+'/blob/main/grammar.md','Grammar')}${link(book+'/tree/main/corpus','Corpus notes')}</p>`);
+    <p class="links">${link(book,'Project')}${link(book+'/blob/v0.3.1/ERRATA.md','Corrections')}${link(book+'/blob/main/grammar.md','Grammar')}${link(book+'/tree/main/corpus','Corpus notes')}</p>`);
   }
 
   function letter() {
@@ -370,8 +370,11 @@
       ${hint ? '<small>'+hint+'</small>' : ''}</label>`;
     const actorMap = {...Desk.actors};
     if (!Desk.memory(desk.source)) delete actorMap.ilo;
-    const scene = desk.actor ? Desk.explain(desk) : null;
-    const missing = 'Ilo needs a memory. Choose who acts before reading the new sentence.';
+    const fieldNeeded = Desk.missing(desk);
+    const scene = fieldNeeded ? null : Desk.explain(desk);
+    const missing = fieldNeeded === 'donor'
+      ? 'Choose who passed on the memory. Choose wea if the donor is unknown.'
+      : 'Ilo needs a memory. Choose who acts before reading the new sentence.';
     const before = pinned && Desk.explain(pinned);
     const compared = ['source','donor','stance','actor','event'].filter(k => pinned && pinned[k] !== desk[k])
       .map(k => ({stance:'judgment', actor:'person', event:'action'}[k] || k));
@@ -382,7 +385,7 @@
           <div class="mobile-reading">${scene ? `<p>${scene.text}</p><p>${scene.english}</p>` : missing}</div>
           <div class="desk-tools"><span class="label">Your choices</span><button class="under" data-action="reset">Reset</button></div>
           ${controls('source','Source',Desk.sources)}
-          ${desk.source === Desk.incoming ? controls('donor','Memory from',Desk.donors) : ''}
+          ${desk.source === Desk.incoming ? controls('donor','Memory from',{'':'Choose a donor…',...Desk.donors}) : ''}
           ${controls('stance','Judgment',Desk.stances)}
           ${controls('actor','Person',desk.actor ? actorMap : {'':'Choose a person…',...actorMap},!Desk.memory(desk.source) ? 'Choose a memory source to use ilo.' : '')}
           ${controls('event','Action',Desk.events)}
@@ -400,7 +403,7 @@
             <p class="constructed">${line(scene.text)}</p>
             <p class="desk-english">${scene.english}</p>
             <button class="light-link pin" data-action="pin">${icon('line')}${pinned ? 'Replace pinned reading' : 'Pin this reading'}</button>
-            ` : `<p class="label">Choose a person</p><p class="desk-english">${missing}</p>`}
+            ` : `<p class="label">${fieldNeeded === 'donor' ? 'Choose a donor' : 'Choose a person'}</p><p class="desk-english">${missing}</p>`}
           </div>
           <p id="message" role="status"></p>
           ${before ? `<div class="pinned">
@@ -436,15 +439,16 @@
         refreshDesk(select.id);
       };
     });
+    return scene ? scene.text : missing;
   }
 
   function refreshDesk(id, message = '', top = false) {
-    sentenceDesk();
+    const announcement = sentenceDesk();
     if (top) $('.desk-layout').scrollIntoView({block:'start'});
     const field = document.getElementById(id) || $(`[data-action="${id}"]`);
     if (field) field.focus({preventScroll:!top});
     $('#message').textContent = message;
-    $('#announce').textContent = message || (desk.actor ? Desk.write(desk) : 'Choose a person. Ilo needs a memory.');
+    $('#announce').textContent = message || announcement;
   }
   async function copyLine(button) {
     const value = Desk.write(desk);
@@ -551,7 +555,7 @@
       }
       case 'clear': query = ''; topic = ''; wordbook(); $('#query').focus(); break;
       case 'pin': pinned = {...desk}; refreshDesk('pin','Reading pinned.'); break;
-      case 'unpin': pinned = null; refreshDesk(desk.actor ? 'pin' : 'actor'); break;
+      case 'unpin': pinned = null; refreshDesk(Desk.missing(desk) || 'pin'); break;
       case 'copy': copyLine(button); break;
       case 'type':
         typing = !typing;

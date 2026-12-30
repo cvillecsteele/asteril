@@ -42,10 +42,10 @@
     "title": "Rain against glass",
     "scene": "Read Cy’s two weather reports in order.",
     "line": "Rikoda na Ari ke ilo kika hu ula.\nDobari mi kika hu ula.",
-    "ask": "Who hears the second fall of rain?",
+    "ask": "Who reports hearing the rain in the present?",
     "choices": [
       ["Ari, in the same memory.", "Ari supplied the memory. Its scope ends at the first full stop."],
-      ["Cy, in the present.", "Dobari means now. Mi is Cy, the writer. The second sentence has its own starting point."],
+      ["Cy, in the present.", "Dobari means now. Mi is Cy, the writer. The two sentences could describe the same rain."],
       ["Bo, the person reading.", "Bo is the addressee, tu. We do not yet know whether Bo can hear it."]
     ],
     "key": 1,

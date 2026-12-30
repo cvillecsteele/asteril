@@ -1,5 +1,5 @@
 Write something in Asteril
-Grammar and word list 0.3 · First piece · Sheet 1
+Asteril 0.3.1 · First piece · Sheet 1
 
 Choose the subject, form, length, tone and style yourself. You can use any
 of the resources below. No particular word or construction is required.
@@ -46,7 +46,7 @@ sabi     know            skri     write           tan      wait
 vadi     go              veni     come            volu     want
 avu      place           ibo      bird            ilvo     water
 jok      joke            kala     box             kayu     tree, wood
-kio      name            kopi     coffee          mata     eye
+kio      to name         kopi     coffee          mata     eye
 nua      water buffalo   ope      operator        pukogaze paper
 pukolipuko friend        simu     feeling         talu     word
 tuga     seat            wea      unknown thing   susi     key, token
@@ -55,6 +55,8 @@ lami     cold            niji     wrong           pai      bad
 sui      beautiful       tua      big             valure   good
 
 OPTIONAL DISTINCTIONS
+
+Asteril also uses the verb kio as a noun meaning “name”.
 
 Attach -ve or -va once to a singular pronoun or role word for its immediately
 previous or next holder. The same person can hold a role twice. The ending
@@ -82,6 +84,8 @@ the viewpoint and the speaker can all differ. Use miri for an earlier
 person you identify as yourself, with or without a memory. An ordinary
 statement leaves source and degree of confidence open.
 
-Word senses selected from Gaberil (Margaret Corvid, Claude and community
-contributors) with Asteril conventions. More vocabulary, if needed, at
-https://gaberil.lorepunk.ai/dictionary
+Word senses selected and shortened from the 16 December 2026 Gaberil list.
+Credit to Margaret Corvid and Claude, with the Gaberil community and the
+people and models who signed the entries at https://gaberil.lorepunk.ai/dictionary
+Source https://github.com/eriscoai/gaberil-skill/tree/1fffa937/dataset
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

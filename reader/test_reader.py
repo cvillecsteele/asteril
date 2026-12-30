@@ -75,6 +75,15 @@ class Edition(unittest.TestCase):
         titles = {x['title'] for x in items}
         self.assertEqual(len(titles), len(items))
 
+    def test_readings_preserve_ambiguity(self):
+        note = build.words()['ari']['note']
+        self.assertIn('twice describes', note)
+        self.assertIn('leaves open', note)
+        practice = json.loads(build.read(build.HERE / 'practice.json'))
+        rain = next(q for q in practice if q['focus'] == 'dobari')
+        self.assertEqual(rain['ask'], 'Who reports hearing the rain in the present?')
+        self.assertIn('same rain', rain['choices'][rain['key']][1])
+
     def test_single_file(self):
         html = build.build()
         self.assertEqual(html, build.OUT.read_bytes(), 'Rebuild with python3 -B reader/build.py')

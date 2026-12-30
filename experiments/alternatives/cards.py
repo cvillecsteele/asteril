@@ -1,5 +1,6 @@
 """Print one private communication exercise. No answers are saved."""
 import argparse
+import csv
 from pathlib import Path
 
 SHEET = Path(__file__).resolve().parents[2] / 'writing' / 'first-piece.txt'
@@ -23,13 +24,32 @@ PAIRS = {
           'Someone told you what it said. You never read it.'),
 }
 
-# Shared vocabulary supplies the underlying words even without the proposed rules.
-EXTRA = """Additional words
+VOCABULARY = Path(__file__).with_name('vocabulary.csv')
+CREDIT = """Selected and shortened from the Gaberil word list of 16 December 2026.
+Margaret Corvid and Claude, with the Gaberil community, gaberil.lorepunk.ai
+and the people and models who signed the entries.
+https://github.com/eriscoai/gaberil-skill/tree/1fffa937/dataset
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/"""
 
-dona give   prena take   sokuna follow, who   fina finish
-pra pair    salaze they say   soca sign   meimei perhaps   sobavi hunch
-duba doubt  kredi believe     vah use     krei build       hupukona person
-Use names freely. You can call the machine M."""
+# Keep the comparison independent of edits to the literary invitation.
+COMMON = """SHARED CONVENTIONS FOR THIS EXERCISE
+
+Use (time) subject verb (object) in statements. Put e between a subject and
+a description. Use ni before what you negate and ha before the verb for a
+completed action. End questions with ma. Start requests with a verb.
+Nouns may be singular or plural. Put a number before the noun. For possession
+put the thing first, then na, then the owner. In direct speech mi refers to
+the speaker and tu to the person addressed. You may use names on their own.
+You can call the machine M."""
+
+
+def vocabulary():
+    with VOCABULARY.open(encoding='utf-8', newline='') as stream:
+        entries = [f"{row['form']:<11}{row['card_gloss']}" for row in csv.DictReader(stream)]
+    mid = (len(entries) + 1) // 2
+    return '\n'.join(f'{entries[i]:<38}{entries[i + mid]}' if i + mid < len(entries)
+                     else entries[i] for i in range(mid))
+
 
 OPTIONS = {
     'base': 'Use the supplied Gaberil vocabulary and shared word order. You may paraphrase.',
@@ -41,12 +61,11 @@ OPTIONS = {
 def card(condition, item=None):
     """Omit the writer's situation and item identifier from every reader card."""
     mode = OPTIONS[condition]
-    sheet = SHEET.read_text(encoding='utf-8')
-    common, optional = sheet.split('OPTIONAL DISTINCTIONS')
-    common = common.split('HOW TO BUILD A LINE')[1].strip()
-    parts = [mode, 'HOW TO BUILD A LINE\n\n' + common, EXTRA]
+    parts = [mode, COMMON, 'WORDS\n\n' + vocabulary(), CREDIT]
     if condition == 'proposal':
-        parts.append('OPTIONAL DISTINCTIONS' + optional.split('Word senses selected')[0].rstrip())
+        sheet = SHEET.read_text(encoding='utf-8')
+        optional = sheet.split('OPTIONAL DISTINCTIONS')[1].split('Word senses selected')[0]
+        parts.append('OPTIONAL DISTINCTIONS' + optional.rstrip())
     if item is None:
         parts.append('Read the message supplied separately. Give your first reading in plain '
                      'English. Include what you cannot tell and any other plausible reading.')
